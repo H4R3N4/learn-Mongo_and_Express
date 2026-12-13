@@ -1,4 +1,4 @@
-import Etudiant from "../models/Etudiant";
+import Etudiant from "../models/Etudiant.js";
 
 // POST /api/etudiant
 export const creer = async (req, res) => {
