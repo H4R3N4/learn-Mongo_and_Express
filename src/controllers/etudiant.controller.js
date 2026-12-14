@@ -1,4 +1,5 @@
 import Etudiant from "../models/Etudiant.js";
+import mongoose from "mongoose";
 
 const idInvalid = (id) => !mongoose.isValidObjectId(id) || !Etudiant.findById(id);
 // POST /api/etudiant
