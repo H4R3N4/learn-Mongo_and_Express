@@ -1,0 +1,23 @@
+# Dépendances (réinstallables avec `npm install`)
+node_modules/
+
+# Variables d'environnement (secrets : URI MongoDB, mots de passe...)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Fichiers système / éditeur
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Builds et couverture de tests
+dist/
+build/
+coverage/
